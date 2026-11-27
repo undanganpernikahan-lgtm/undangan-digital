@@ -306,6 +306,19 @@
         background: #d9d9d9; flex: none;
       }
       .couple-circle svg { width: 100%; height: 100%; display: block; }
+    
+      /* ---------- Placeholder unggah foto (bingkai lengkung, tanpa foto) ---------- */
+      .upload-ph {
+        width: min(262px, 66vw); aspect-ratio: 800 / 1202;
+        border-radius: 999px 999px 14px 14px; border: 2px solid var(--gold-line);
+        outline: 6px solid var(--blush); margin: 1.1rem 0 0.6rem;
+        background: #f6efe6;
+        display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.7rem;
+        color: var(--muted);
+      }
+      .upload-ph.hero { width: min(292px, 74vw); margin: 1.3rem auto 1.2rem; }
+      .upload-ph .up-icon { width: 46px; height: 46px; opacity: 0.65; }
+      .upload-ph .up-text { font-size: 1.05rem; letter-spacing: 0.05em; color: var(--muted); }
     </style>
   </head>
   <body class="locked">
@@ -314,7 +327,7 @@
     <div class="cover" id="cover">
       <div class="cover-inner">
         <p class="kicker">Undangan Pernikahan</p>
-        <div class="couple-ph"><div class="couple-circle"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="62" cy="68" r="28" fill="#f2f2f2"/><path d="M20 200 Q20 118 62 118 Q104 118 104 200 Z" fill="#f2f2f2"/><circle cx="138" cy="68" r="28" fill="#f2f2f2"/><path d="M96 200 Q96 118 138 118 Q180 118 180 200 Z" fill="#f2f2f2"/></svg></div><span class="av-label">Foto kedua mempelai</span></div>
+        <div class="upload-ph"><svg class="up-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.5-3.5a2 2 0 0 0-3 0L6 20"/></svg><span class="up-text">kedua mempelai</span></div>
         <h1 class="cover-names">Mempelai Pria &amp; Mempelai Wanita</h1>
         <p class="cover-date">SABTU, 18 SEPTEMBER 2027</p>
         <div class="cover-guest">
@@ -335,7 +348,7 @@
       <section class="hero" id="beranda">
         <p class="ornament" aria-hidden="true">❦</p>
         <p class="kicker">The Wedding Of</p>
-        <div class="couple-ph"><div class="couple-circle"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="62" cy="68" r="28" fill="#f2f2f2"/><path d="M20 200 Q20 118 62 118 Q104 118 104 200 Z" fill="#f2f2f2"/><circle cx="138" cy="68" r="28" fill="#f2f2f2"/><path d="M96 200 Q96 118 138 118 Q180 118 180 200 Z" fill="#f2f2f2"/></svg></div><span class="av-label">Foto kedua mempelai</span></div>
+        <div class="upload-ph hero"><svg class="up-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.5-3.5a2 2 0 0 0-3 0L6 20"/></svg><span class="up-text">kedua mempelai</span></div>
         <h2 class="hero-names reveal">Mempelai Pria &amp; Mempelai Wanita</h2>
         <p class="hero-date reveal">SABTU, 18 . 09 . 2027</p>
       </section>
@@ -365,8 +378,9 @@
         <p class="kicker reveal">Mempelai</p>
         <h2 class="title reveal">Dua Hati, Satu Tujuan</h2>
 
+        <div class="upload-ph"><svg class="up-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.5-3.5a2 2 0 0 0-3 0L6 20"/></svg><span class="up-text">kedua mempelai</span></div>
+
         <div class="person reveal">
-          <div class="avatar-ph person-avatar"><div class="av-circle"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50" fill="#d9d9d9"/><circle cx="50" cy="36" r="17" fill="#f2f2f2"/><path d="M12 100 Q12 62 50 62 Q88 62 88 100 Z" fill="#f2f2f2"/></svg></div><span class="av-label">foto pria</span></div>
           <p class="nick">Mempelai Pria</p>
           <h3>Nama Mempelai Pria</h3>
           <p class="parents">Putra dari</p>
@@ -376,7 +390,6 @@
         <p class="amp-big reveal" aria-hidden="true">&amp;</p>
 
         <div class="person reveal">
-          <div class="avatar-ph person-avatar"><div class="av-circle"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50" fill="#d9d9d9"/><circle cx="50" cy="36" r="17" fill="#f2f2f2"/><path d="M12 100 Q12 62 50 62 Q88 62 88 100 Z" fill="#f2f2f2"/></svg></div><span class="av-label">foto wanita</span></div>
           <p class="nick">Mempelai Wanita</p>
           <h3>Nama Mempelai Wanita</h3>
           <p class="parents">Putri dari</p>
