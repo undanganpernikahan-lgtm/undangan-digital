@@ -454,7 +454,7 @@
       <section id="rsvp">
         <p class="kicker reveal">RSVP dan Ucapan</p>
         <h2 class="title reveal">Konfirmasi Kehadiran</h2>
-        <p class="lead reveal">Mohon konfirmasi kehadiran dan titipkan doa terbaik untuk kedua mempelai.</p>
+        <p class="lead reveal">Mohon konfirmasi kehadiran dan titipkan doa terbaik untuk kedua mempelai. Ucapan Anda juga akan diteruskan ke WhatsApp mempelai.</p>
 
         <form class="rsvp reveal" id="rsvpForm">
           <div>
@@ -489,7 +489,7 @@
       </section>
 
       <footer>
-        Ini contoh tampilan undangan digital. Nama mempelai, tanggal, tempat, dan nomor rekening di halaman ini adalah contoh dan bisa diganti sesuai pesanan.
+        Ini contoh tampilan undangan digital. Nama mempelai, tanggal, tempat, nomor rekening, dan nomor WhatsApp di halaman ini adalah contoh dan bisa diganti sesuai pesanan.
       </footer>
       <div class="spacer"></div>
     </div>
@@ -613,6 +613,8 @@
         });
 
         /* Buku tamu dan RSVP */
+        /* Nomor WhatsApp mempelai untuk RSVP (kode negara tanpa +, contoh: 6281234567890). Ganti nomor ini di setiap pesanan. */
+        var WA_NUMBER = "6281234567890";
         var guestbook = document.getElementById("guestbook");
         function badgeClass(attend) {
           return attend === "Berhalangan" ? "badge no" : "badge";
@@ -646,7 +648,10 @@
             return;
           }
           guestbook.insertBefore(makeWish(name, attend, msg), guestbook.firstChild);
-          note.textContent = "Terima kasih, ucapan dari " + name + " sudah tampil di buku tamu.";
+          var attendLabel = attend === "Hadir" ? "Hadir, insya Allah" : attend === "Ragu" ? "Masih ragu" : "Berhalangan hadir";
+          var waText = "Halo Bagas & Laras!\nSaya " + name + ".\nKonfirmasi kehadiran: " + attendLabel + ".\nUcapan: " + msg;
+          window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(waText), "_blank");
+          note.textContent = "Terima kasih, ucapan dari " + name + " sudah tampil di buku tamu dan diteruskan ke WhatsApp mempelai. Silakan tekan Kirim di WhatsApp.";
           document.getElementById("f-msg").value = "";
           guestbook.scrollIntoView({ behavior: "smooth", block: "nearest" });
         });
