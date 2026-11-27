@@ -297,6 +297,15 @@
       .cover-avatars { margin: 1.1rem 0 0.6rem; }
       .hero-avatars { margin: 1.3rem auto 1.2rem; }
       .person-avatar .av-circle { width: 128px; height: 128px; }
+    
+      /* ---------- Lingkaran foto kedua mempelai ---------- */
+      .couple-ph { display: flex; flex-direction: column; align-items: center; gap: 0.5rem; margin: 1.1rem 0 0.6rem; }
+      .couple-circle {
+        width: 230px; height: 230px; border-radius: 50%; overflow: hidden;
+        border: 2px solid var(--gold-line); outline: 6px solid var(--blush);
+        background: #d9d9d9; flex: none;
+      }
+      .couple-circle svg { width: 100%; height: 100%; display: block; }
     </style>
   </head>
   <body class="locked">
@@ -305,7 +314,7 @@
     <div class="cover" id="cover">
       <div class="cover-inner">
         <p class="kicker">Undangan Pernikahan</p>
-        <div class="avatar-pair cover-avatars"><div class="avatar-ph"><div class="av-circle"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50" fill="#d9d9d9"/><circle cx="50" cy="36" r="17" fill="#f2f2f2"/><path d="M12 100 Q12 62 50 62 Q88 62 88 100 Z" fill="#f2f2f2"/></svg></div><span class="av-label">foto pria</span></div><div class="avatar-ph"><div class="av-circle"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50" fill="#d9d9d9"/><circle cx="50" cy="36" r="17" fill="#f2f2f2"/><path d="M12 100 Q12 62 50 62 Q88 62 88 100 Z" fill="#f2f2f2"/></svg></div><span class="av-label">foto wanita</span></div></div>
+        <div class="couple-ph"><div class="couple-circle"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="62" cy="68" r="28" fill="#f2f2f2"/><path d="M20 200 Q20 118 62 118 Q104 118 104 200 Z" fill="#f2f2f2"/><circle cx="138" cy="68" r="28" fill="#f2f2f2"/><path d="M96 200 Q96 118 138 118 Q180 118 180 200 Z" fill="#f2f2f2"/></svg></div><span class="av-label">Foto kedua mempelai</span></div>
         <h1 class="cover-names">Mempelai Pria &amp; Mempelai Wanita</h1>
         <p class="cover-date">SABTU, 18 SEPTEMBER 2027</p>
         <div class="cover-guest">
@@ -326,7 +335,7 @@
       <section class="hero" id="beranda">
         <p class="ornament" aria-hidden="true">❦</p>
         <p class="kicker">The Wedding Of</p>
-        <div class="avatar-pair hero-avatars"><div class="avatar-ph"><div class="av-circle"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50" fill="#d9d9d9"/><circle cx="50" cy="36" r="17" fill="#f2f2f2"/><path d="M12 100 Q12 62 50 62 Q88 62 88 100 Z" fill="#f2f2f2"/></svg></div><span class="av-label">foto pria</span></div><div class="avatar-ph"><div class="av-circle"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="50" fill="#d9d9d9"/><circle cx="50" cy="36" r="17" fill="#f2f2f2"/><path d="M12 100 Q12 62 50 62 Q88 62 88 100 Z" fill="#f2f2f2"/></svg></div><span class="av-label">foto wanita</span></div></div>
+        <div class="couple-ph"><div class="couple-circle"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="62" cy="68" r="28" fill="#f2f2f2"/><path d="M20 200 Q20 118 62 118 Q104 118 104 200 Z" fill="#f2f2f2"/><circle cx="138" cy="68" r="28" fill="#f2f2f2"/><path d="M96 200 Q96 118 138 118 Q180 118 180 200 Z" fill="#f2f2f2"/></svg></div><span class="av-label">Foto kedua mempelai</span></div>
         <h2 class="hero-names reveal">Mempelai Pria &amp; Mempelai Wanita</h2>
         <p class="hero-date reveal">SABTU, 18 . 09 . 2027</p>
       </section>
