@@ -537,12 +537,25 @@
         var cover = document.getElementById("cover");
         var nav = document.getElementById("bottomNav");
         document.getElementById("openBtn").addEventListener("click", function () {
+          var _m = document.getElementById("bgMusic");
+          if (_m) { _m.volume = 0.6; _m.play().catch(function () {}); }
           cover.classList.add("open");
           document.body.classList.remove("locked");
           nav.classList.add("show");
           window.scrollTo(0, 0);
           setTimeout(function () { cover.style.display = "none"; }, 1000);
         });
+
+        /* Tombol musik: nyala/mati */
+        var musicBtn = document.getElementById("musicBtn");
+        if (musicBtn) {
+          musicBtn.addEventListener("click", function () {
+            var m = document.getElementById("bgMusic");
+            if (!m) return;
+            if (m.paused) { m.play().catch(function () {}); musicBtn.textContent = "\u266a"; }
+            else { m.pause(); musicBtn.textContent = "\u2715"; }
+          });
+        }
 
         /* Hitung mundur ke akad nikah, Sabtu 18 September 2027 pukul 08.00 WIB */
         var target = new Date("2027-09-18T08:00:00+07:00").getTime();
@@ -657,5 +670,8 @@
         });
       })();
     </script>
+  
+    <audio id="bgMusic" src="musik.mp3" loop preload="auto"></audio>
+    <button id="musicBtn" type="button" aria-label="Musik" style="position:fixed;right:14px;bottom:86px;z-index:60;width:44px;height:44px;border-radius:50%;border:1px solid #b08d57;background:#fff;color:#7a1f2f;font-size:20px;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.15)">♪</button>
   </body>
 </html>
